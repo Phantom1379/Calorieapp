@@ -1,4 +1,5 @@
 name: Build IPA
+# 22 Dec 23:25 GMT: previous run (51188312168) was cancelled by GitHub before any step ran (no hosted macOS runner acquired; capacity queue). This push re-triggers the build.
 on:
   workflow_dispatch:
   push:
