@@ -1,11 +1,11 @@
 name: Build IPA
-# 22 Dec 23:25 GMT: previous run (51188312168) was cancelled by GitHub before any step ran (no hosted macOS runner acquired; capacity queue). This push re-triggers the build.
+# 22 Dec 23:45 GMT: two runs in a row (51188312168, 51197274049) were cancelled by GitHub with no hosted macOS runner acquired (arm64 capacity queue). Switching to the larger macos-15 runner pool; this push also re-triggers the build.
 on:
   workflow_dispatch:
   push:
 jobs:
   build:
-    runs-on: macos-26
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
       - name: Make project
