@@ -1,3 +1,29 @@
 name: Build IPA
 # 22 Dec 23:45 GMT: two runs in a row (51188312168, 51197274049) were cancelled by GitHub with no hosted macOS runner acquired (arm64 capacity queue). Switching to the larger macos-15 runner pool; this push also re-triggers the build.
 # 23 Dec 00:13 GMT: run 51201162305 on macos-15 was also cancelled with no runner acquired (GitHub's ~15-minute acquisition limit). The label itself is valid and got runners for a sibling repo minutes apart, so this is still capacity luck, not config. Comment-only change; this push re-triggers the build.
+on:
+  workflow_dispatch:
+  push:
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make project
+        run: |
+          brew install xcodegen
+          xcodegen generate
+      - name: Build unsigned app
+        run: |
+          xcodebuild -project Thali.xcodeproj -scheme Thali -configuration Release \
+            -sdk iphoneos -destination 'generic/platform=iOS' \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
+      - name: Package IPA
+        run: |
+          mkdir Payload
+          cp -r build/Build/Products/Release-iphoneos/Thali.app Payload/
+          zip -r Thali.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Thali-ipa
+          path: Thali.ipa
