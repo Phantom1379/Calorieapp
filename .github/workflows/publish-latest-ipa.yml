@@ -1,3 +1,4 @@
+# 23 Dec 14:00: retriggered to publish the photo-counting IPA (this workflow only runs when this file changes).
 name: publish-latest-ipa
 
 on:
