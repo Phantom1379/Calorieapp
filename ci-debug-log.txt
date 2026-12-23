@@ -1,0 +1,151 @@
+Command line invocation:
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild -project Thali.xcodeproj -scheme Thali -configuration Release -sdk iphoneos -destination generic/platform=iOS -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    SDKROOT = iphoneos18.5
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'Thali' in project 'Thali' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: e3929243a34009fa878700ee9645d774
+Build description path: /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/XCBuildData/e3929243a34009fa878700ee9645d774.xcbuilddata
+CreateBuildDirectory /Users/runner/work/Calorieapp/Calorieapp/build/Build/Products
+    cd /Users/runner/work/Calorieapp/Calorieapp/Thali.xcodeproj
+    builtin-create-build-directory /Users/runner/work/Calorieapp/Calorieapp/build/Build/Products
+
+CreateBuildDirectory /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex
+    cd /Users/runner/work/Calorieapp/Calorieapp/Thali.xcodeproj
+    builtin-create-build-directory /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex
+
+ClangStatCache /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk /Users/runner/work/Calorieapp/Calorieapp/build/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache
+    cd /Users/runner/work/Calorieapp/Calorieapp/Thali.xcodeproj
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -o /Users/runner/work/Calorieapp/Calorieapp/build/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache
+
+WriteAuxiliaryFile /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali-45539079f80194e16ebe4d9e226eea92-VFS-iphoneos/all-product-headers.yaml
+    cd /Users/runner/work/Calorieapp/Calorieapp/Thali.xcodeproj
+    write-file /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali-45539079f80194e16ebe4d9e226eea92-VFS-iphoneos/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+    cd /Users/runner/work/Calorieapp/Calorieapp/Thali.xcodeproj
+    builtin-create-build-directory /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+
+CreateBuildDirectory /Users/runner/work/Calorieapp/Calorieapp/build/Build/Products/Release-iphoneos
+    cd /Users/runner/work/Calorieapp/Calorieapp/Thali.xcodeproj
+    builtin-create-build-directory /Users/runner/work/Calorieapp/Calorieapp/build/Build/Products/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali.hmap (in target 'Thali' from project 'Thali')
+    cd /Users/runner/work/Calorieapp/Calorieapp
+    write-file /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali.hmap
+
+WriteAuxiliaryFile /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/empty-Thali.plist (in target 'Thali' from project 'Thali')
+    cd /Users/runner/work/Calorieapp/Calorieapp
+    write-file /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/empty-Thali.plist
+
+WriteAuxiliaryFile /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali.DependencyStaticMetadataFileList (in target 'Thali' from project 'Thali')
+    cd /Users/runner/work/Calorieapp/Calorieapp
+    write-file /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali.DependencyMetadataFileList (in target 'Thali' from project 'Thali')
+    cd /Users/runner/work/Calorieapp/Calorieapp
+    write-file /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali-project-headers.hmap (in target 'Thali' from project 'Thali')
+    cd /Users/runner/work/Calorieapp/Calorieapp
+    write-file /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali-own-target-headers.hmap (in target 'Thali' from project 'Thali')
+    cd /Users/runner/work/Calorieapp/Calorieapp
+    write-file /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali-generated-files.hmap (in target 'Thali' from project 'Thali')
+    cd /Users/runner/work/Calorieapp/Calorieapp
+    write-file /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali-all-target-headers.hmap (in target 'Thali' from project 'Thali')
+    cd /Users/runner/work/Calorieapp/Calorieapp
+    write-file /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali-all-non-framework-target-headers.hmap (in target 'Thali' from project 'Thali')
+    cd /Users/runner/work/Calorieapp/Calorieapp
+    write-file /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali_const_extract_protocols.json (in target 'Thali' from project 'Thali')
+    cd /Users/runner/work/Calorieapp/Calorieapp
+    write-file /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali.SwiftFileList (in target 'Thali' from project 'Thali')
+    cd /Users/runner/work/Calorieapp/Calorieapp
+    write-file /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali.SwiftConstValuesFileList (in target 'Thali' from project 'Thali')
+    cd /Users/runner/work/Calorieapp/Calorieapp
+    write-file /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali.LinkFileList (in target 'Thali' from project 'Thali')
+    cd /Users/runner/work/Calorieapp/Calorieapp
+    write-file /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali-OutputFileMap.json (in target 'Thali' from project 'Thali')
+    cd /Users/runner/work/Calorieapp/Calorieapp
+    write-file /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali-OutputFileMap.json
+
+MkDir /Users/runner/work/Calorieapp/Calorieapp/build/Build/Products/Release-iphoneos/Thali.app (in target 'Thali' from project 'Thali')
+    cd /Users/runner/work/Calorieapp/Calorieapp
+    /bin/mkdir -p /Users/runner/work/Calorieapp/Calorieapp/build/Build/Products/Release-iphoneos/Thali.app
+
+ProcessInfoPlistFile /Users/runner/work/Calorieapp/Calorieapp/build/Build/Products/Release-iphoneos/Thali.app/Info.plist /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/empty-Thali.plist (in target 'Thali' from project 'Thali')
+    cd /Users/runner/work/Calorieapp/Calorieapp
+    builtin-infoPlistUtility /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/empty-Thali.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/Calorieapp/Calorieapp/build/Build/Products/Release-iphoneos/Thali.app/PkgInfo -expandbuildsettings -format binary -platform iphoneos -requiredArchitecture arm64 -o /Users/runner/work/Calorieapp/Calorieapp/build/Build/Products/Release-iphoneos/Thali.app/Info.plist
+
+SwiftDriver Thali normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Thali' from project 'Thali')
+    cd /Users/runner/work/Calorieapp/Calorieapp
+    builtin-SwiftDriver -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Thali -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -target arm64-apple-ios26.0 -g -module-cache-path /Users/runner/work/Calorieapp/Calorieapp/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/Calorieapp/Calorieapp/build/Build/Products/Release-iphoneos -F /Users/runner/work/Calorieapp/Calorieapp/build/Build/Products/Release-iphoneos -parse-as-library -c -num-threads 4 -Xcc -ivfsstatcache -Xcc /Users/runner/work/Calorieapp/Calorieapp/build/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -output-file-map /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/Calorieapp/Calorieapp/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali-generated-files.hmap -Xcc -I/Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali-own-target-headers.hmap -Xcc -I/Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali-project-headers.hmap -Xcc -I/Users/runner/work/Calorieapp/Calorieapp/build/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali-Swift.h -working-directory /Users/runner/work/Calorieapp/Calorieapp -no-emit-module-separately-wmo
+
+SwiftDriver\ Compilation Thali normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Thali' from project 'Thali')
+    cd /Users/runner/work/Calorieapp/Calorieapp
+    builtin-Swift-Compilation -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Thali -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -target arm64-apple-ios26.0 -g -module-cache-path /Users/runner/work/Calorieapp/Calorieapp/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/Calorieapp/Calorieapp/build/Build/Products/Release-iphoneos -F /Users/runner/work/Calorieapp/Calorieapp/build/Build/Products/Release-iphoneos -parse-as-library -c -num-threads 4 -Xcc -ivfsstatcache -Xcc /Users/runner/work/Calorieapp/Calorieapp/build/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -output-file-map /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/Calorieapp/Calorieapp/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali-generated-files.hmap -Xcc -I/Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali-own-target-headers.hmap -Xcc -I/Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali-project-headers.hmap -Xcc -I/Users/runner/work/Calorieapp/Calorieapp/build/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali-Swift.h -working-directory /Users/runner/work/Calorieapp/Calorieapp -no-emit-module-separately-wmo
+
+SwiftCompile normal arm64 Compiling\ App.swift /Users/runner/work/Calorieapp/Calorieapp/App.swift (in target 'Thali' from project 'Thali')
+
+SwiftCompile normal arm64 /Users/runner/work/Calorieapp/Calorieapp/App.swift (in target 'Thali' from project 'Thali')
+    cd /Users/runner/work/Calorieapp/Calorieapp
+    
+/Users/runner/work/Calorieapp/Calorieapp/App.swift:2:8: error: no such module 'FoundationModels'
+import FoundationModels
+       ^
+
+Failed frontend command:
+/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c /Users/runner/work/Calorieapp/Calorieapp/App.swift -emit-module-path /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali.swiftmodule -emit-module-doc-path /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali.swiftdoc -emit-module-source-info-path /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali.swiftsourceinfo -emit-dependencies-path /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali-master.d -emit-const-values-path /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali-master.swiftconstvalues -serialize-diagnostics-path /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali-master.dia -emit-objc-header-path /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali-Swift.h -emit-abi-descriptor-path /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali.abi.json -target arm64-apple-ios26.0 -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -I /Users/runner/work/Calorieapp/Calorieapp/build/Build/Products/Release-iphoneos -F /Users/runner/work/Calorieapp/Calorieapp/build/Build/Products/Release-iphoneos -no-color-diagnostics -g -debug-info-format\=dwarf -dwarf-version\=5 -module-cache-path /Users/runner/work/Calorieapp/Calorieapp/build/ModuleCache.noindex -swift-version 5 -enforce-exclusivity\=checked -O -serialize-debugging-options -const-gather-protocols-file /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/Thali_const_extract_protocols.json -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/runner/work/Calorieapp/Calorieapp/build/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/runner/work/Calorieapp/Calorieapp -resource-dir /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift -file-compilation-dir /Users/runner/work/Calorieapp/Calorieapp -Xcc -ivfsstatcache -Xcc /Users/runner/work/Calorieapp/Calorieapp/build/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -Xcc -I/Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/swift-overrides.hmap -Xcc -iquote -Xcc /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali-generated-files.hmap -Xcc -I/Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali-own-target-headers.hmap -Xcc -I/Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Thali-project-headers.hmap -Xcc -I/Users/runner/work/Calorieapp/Calorieapp/build/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/DerivedSources -module-name Thali -frontend-parseable-output -disable-clang-spi -target-sdk-version 18.5 -target-sdk-name iphoneos18.5 -external-plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins\#/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server -external-plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/local/lib/swift/host/plugins\#/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server -in-process-plugin-server-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/local/lib/swift/host/plugins -enable-default-cmo -parse-as-library -num-threads 4 -o /Users/runner/work/Calorieapp/Calorieapp/build/Build/Intermediates.noindex/Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/App.o -index-unit-output-path /Thali.build/Release-iphoneos/Thali.build/Objects-normal/arm64/App.o
+/Users/runner/work/Calorieapp/Calorieapp/Thali.xcodeproj: warning: The iOS deployment target 'IPHONEOS_DEPLOYMENT_TARGET' is set to 26.0, but the range of supported deployment target versions is 12.0 to 18.5.99. (in target 'Thali' from project 'Thali')
+note: Disabling previews because SWIFT_VERSION is set and SWIFT_OPTIMIZATION_LEVEL=-O, expected -Onone (in target 'Thali' from project 'Thali')
+** BUILD FAILED **
+
+
+The following build commands failed:
+	SwiftCompile normal arm64 /Users/runner/work/Calorieapp/Calorieapp/App.swift (in target 'Thali' from project 'Thali')
+	SwiftCompile normal arm64 Compiling\ App.swift /Users/runner/work/Calorieapp/Calorieapp/App.swift (in target 'Thali' from project 'Thali')
+	Building project Thali with scheme Thali and configuration Release
+(3 failures)
