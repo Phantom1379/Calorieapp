@@ -3,6 +3,7 @@ name: Build IPA
 # 23 Dec 00:13 GMT: run 51201162305 on macos-15 was also cancelled with no runner acquired (GitHub's ~15-minute acquisition limit). The label itself is valid and got runners for a sibling repo minutes apart, so this is still capacity luck, not config. Comment-only change; this push re-triggers the build.
 # 23 Dec 00:32 GMT: five runner-acquisition cancels in a row (51206131513 the fifth, macos-15 arm64) while a sibling repo's arm64 jobs got runners minutes apart. Moving this job to the x64 pool: macos-15-intel. Host CPU arch does not matter for an iphoneos device build (-sdk iphoneos always produces arm64 device binaries). This push also re-triggers the build.
 # 23 Dec 00:50 GMT: run 51209189763 finally got a runner on macos-15-intel and failed for real at the xcodebuild step (exit 65). Adding the same debug-log mechanism the sibling repo uses: tee the build output, and on failure commit the log tail to the repo as ci-debug-log.txt so the actual compiler error is readable without signing in. Commits whose message starts with the ci-debug tag skip the build job, so this cannot loop. (Run 51212412795 was skipped because the previous commit message quoted that tag verbatim; retriggering with a tag-free message.)
+# 23 Dec 01:07 GMT: run 51212620925's committed log shows the real error: App.swift line 2 does `import FoundationModels`, Apple's on-device AI framework from the iOS 26 SDK, and the macos-15 image only carries Xcode 16.4 (iOS 18.5 SDK), which has no such module. The app also targets iOS 26.0. Fix: run on the macOS 26 image instead, which stays on the roomy x64 pool (macos-26-intel) but ships Xcode 26.6 with the iOS 26 SDK. This push also re-triggers the build.
 on:
   workflow_dispatch:
   push:
@@ -10,7 +11,7 @@ permissions:
   contents: write
 jobs:
   build:
-    runs-on: macos-15-intel
+    runs-on: macos-26-intel
     if: ${{ !contains(github.event.head_commit.message, '[ci-debug]') }}
     steps:
       - uses: actions/checkout@v4
