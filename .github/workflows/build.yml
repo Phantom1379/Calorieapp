@@ -1,12 +1,13 @@
 name: Build IPA
 # 22 Dec 23:45 GMT: two runs in a row (51188312168, 51197274049) were cancelled by GitHub with no hosted macOS runner acquired (arm64 capacity queue). Switching to the larger macos-15 runner pool; this push also re-triggers the build.
 # 23 Dec 00:13 GMT: run 51201162305 on macos-15 was also cancelled with no runner acquired (GitHub's ~15-minute acquisition limit). The label itself is valid and got runners for a sibling repo minutes apart, so this is still capacity luck, not config. Comment-only change; this push re-triggers the build.
+# 23 Dec 00:32 GMT: five runner-acquisition cancels in a row (51206131513 the fifth, macos-15 arm64) while a sibling repo's arm64 jobs got runners minutes apart. Moving this job to the x64 pool: macos-15-intel. Host CPU arch does not matter for an iphoneos device build (-sdk iphoneos always produces arm64 device binaries). This push also re-triggers the build.
 on:
   workflow_dispatch:
   push:
 jobs:
   build:
-    runs-on: macos-15
+    runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
       - name: Make project
