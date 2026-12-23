@@ -1,0 +1,40 @@
+name: publish-latest-ipa
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-latest-ipa.yml'
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch latest successful Thali IPA
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          RUN_ID=$(curl -sS -H "Authorization: Bearer $GH_TOKEN" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/build.yml/runs?status=success&per_page=1" \
+            | python3 -c 'import json,sys; print(json.load(sys.stdin)["workflow_runs"][0]["id"])')
+          echo "using run $RUN_ID"
+          ART_ID=$(curl -sS -H "Authorization: Bearer $GH_TOKEN" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/runs/$RUN_ID/artifacts" \
+            | python3 -c 'import json,sys; d=json.load(sys.stdin); print(d["artifacts"][0]["id"])')
+          echo "using artifact $ART_ID"
+          curl -sSL -H "Authorization: Bearer $GH_TOKEN" -o ipa.zip \
+            "https://api.github.com/repos/${{ github.repository }}/actions/artifacts/$ART_ID/zip"
+          unzip -o ipa.zip
+          ls -la
+      - name: Publish release with the IPA
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: thali-build-${{ github.run_number }}
+          name: "Thali IPA · build ${{ github.run_number }}"
+          files: "*.ipa"
