@@ -2,12 +2,16 @@ name: Build IPA
 # 22 Dec 23:45 GMT: two runs in a row (51188312168, 51197274049) were cancelled by GitHub with no hosted macOS runner acquired (arm64 capacity queue). Switching to the larger macos-15 runner pool; this push also re-triggers the build.
 # 23 Dec 00:13 GMT: run 51201162305 on macos-15 was also cancelled with no runner acquired (GitHub's ~15-minute acquisition limit). The label itself is valid and got runners for a sibling repo minutes apart, so this is still capacity luck, not config. Comment-only change; this push re-triggers the build.
 # 23 Dec 00:32 GMT: five runner-acquisition cancels in a row (51206131513 the fifth, macos-15 arm64) while a sibling repo's arm64 jobs got runners minutes apart. Moving this job to the x64 pool: macos-15-intel. Host CPU arch does not matter for an iphoneos device build (-sdk iphoneos always produces arm64 device binaries). This push also re-triggers the build.
+# 23 Dec 00:50 GMT: run 51209189763 finally got a runner on macos-15-intel and failed for real at the xcodebuild step (exit 65). Adding the same debug-log mechanism the sibling repo uses: tee the build output, and on failure commit the log tail to the repo as ci-debug-log.txt so the actual compiler error is readable without signing in. Commits whose message starts [ci-debug] skip the build job, so this cannot loop.
 on:
   workflow_dispatch:
   push:
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: macos-15-intel
+    if: ${{ !contains(github.event.head_commit.message, '[ci-debug]') }}
     steps:
       - uses: actions/checkout@v4
       - name: Make project
@@ -15,10 +19,21 @@ jobs:
           brew install xcodegen
           xcodegen generate
       - name: Build unsigned app
+        id: build_app
         run: |
+          set -o pipefail
           xcodebuild -project Thali.xcodeproj -scheme Thali -configuration Release \
             -sdk iphoneos -destination 'generic/platform=iOS' \
-            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build 2>&1 | tee build-log.log
+      - name: Save build log on failure
+        if: failure() && steps.build_app.conclusion == 'failure'
+        run: |
+          tail -n 300 build-log.log > ci-debug-log.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ci-debug-log.txt
+          git commit -m "[ci-debug] Thali build log tail from run $GITHUB_RUN_ID"
+          git push
       - name: Package IPA
         run: |
           mkdir Payload
